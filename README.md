@@ -6,10 +6,10 @@ A KiCad design for a single-channel ECG front end with an ADC, microcontroller a
 >
 > **Safety:** this is an educational project, not a medical device. Do not connect it to a person.
 
-<!-- Add images here, for example:
-![Schematic](images/schematic.png)
-![PCB 3D view](images/pcb-3d.png)
--->
+
+<img width="1920" height="1080" alt="{E97A96EC-4AFD-42BA-A249-12A02BED319C}" src="https://github.com/user-attachments/assets/9e69041a-0498-4976-b0e9-9dcd22f51403" />
+<img width="873" height="709" alt="{CDE62E0F-A134-419C-9846-56EECBD26453}" src="https://github.com/user-attachments/assets/8bd0fa2e-9667-4ddb-8417-a996fba6c8d8" />
+<img width="1009" height="728" alt="{A7A928F9-771C-421A-BA6C-66C2A570F527}" src="https://github.com/user-attachments/assets/8adaff02-d37f-46b2-b24a-a5b361a7c4e9" />
 
 ## Overview
 
